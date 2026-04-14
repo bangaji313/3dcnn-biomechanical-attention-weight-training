@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment files ---
+.env
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Data / artifacts (deep learning) ---
+# Ignore all datasets and derived data
+/data/
+/data_processed/
+/data_final/
+
+# Ignore large numpy arrays and model checkpoints everywhere
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# --- Test / build artifacts ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
